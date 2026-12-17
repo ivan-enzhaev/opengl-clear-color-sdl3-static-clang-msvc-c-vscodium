@@ -4,7 +4,7 @@ if(NOT CMAKE_BUILD_TYPE)
     set(CMAKE_BUILD_TYPE "Debug")
 endif()
 
-project(opengl-clear-color-sdl3-static-clang-msvc-vscodium LANGUAGES C)
+project(opengl-clear-color-sdl3-static-clang-msvc-c-vscodium LANGUAGES C)
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
